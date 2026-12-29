@@ -1,0 +1,6 @@
+-c requirements.txt
+-r requirements.in
+pytest==9.2.0
+httpx==0.29.0
+ruff==0.17.8
+pip-tools==7.5.2
